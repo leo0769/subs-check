@@ -78,9 +78,21 @@ md = """# 📡 节点检测报告
 
 ## 订阅
 
+主链接（官方源，优先用这条）：
+
 ```
-https://ghfast.top/https://raw.githubusercontent.com/leo0769/subs-check/master/result/clash_full.yaml
+https://raw.githubusercontent.com/leo0769/subs-check/master/result/clash_full.yaml
 ```
+
+备用镜像（直连不通时换这两条，任选其一）：
+
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/leo0769/subs-check/master/result/clash_full.yaml
+https://cdn.jsdelivr.net/gh/leo0769/subs-check@master/result/clash_full.yaml
+```
+
+> ⚠️ 原 `ghfast.top` 前缀已失效，已从本报告移除。
+> jsDelivr 走分支缓存，最长滞后 12 小时；急用请用官方源或 gh-proxy.com。
 
 Clash 更新订阅即可拿到最新节点；此链接长期不变，每 6 小时自动刷新。
 
