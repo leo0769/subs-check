@@ -2,7 +2,7 @@
 proxies:
     - alterId: 0
       cipher: auto
-      name: ❓Other_1|1.2MB/s
+      name: "\U0001F1F3\U0001F1ECNG_1|1.2MB/s"
       port: 11371
       server: 31.57.98.15
       servername: xmfhlpy.com
@@ -12,9 +12,25 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: chrome
+      name: "\U0001F1EA\U0001F1F8ES_1|4.5MB/s"
+      network: xhttp
+      port: 443
+      server: es1.efv.me
+      servername: es1.efv.me
+      skip-cert-verify: false
+      sni: es1.efv.me
+      tls: true
+      type: vless
+      udp: true
+      uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+      xhttp-opts:
+        host: es1.efv.me
+        mode: stream-one
+        path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EE\U0001F1F9IT_1|2.4MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_1|3.6MB/s"
       port: 11371
       server: 202.50.253.69
       servername: xmfhlpy.com
@@ -26,7 +42,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EA\U0001F1F8ES_1|1.6MB/s"
+      name: "\U0001F1EA\U0001F1F8ES_2|1.5MB/s"
       port: 11371
       server: 151.247.78.15
       servername: xmfhlpy.com
@@ -38,7 +54,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_1|20.6MB/s"
+      name: "\U0001F1FA\U0001F1F8US_1|4.8MB/s"
       port: 1270
       server: 158.173.4.208
       servername: xmfhlpy.com
@@ -50,7 +66,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_2|4.8MB/s"
+      name: "\U0001F1FA\U0001F1F8US_2|4.6MB/s"
       port: 1270
       server: 158.173.6.208
       servername: xmfhlpy.com
@@ -62,7 +78,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_3|5.7MB/s"
+      name: "\U0001F1FA\U0001F1F8US_3|5.9MB/s"
       port: 11371
       server: 76.9.109.15
       servername: xmfhlpy.com
@@ -74,7 +90,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E8\U0001F1E6CA_1|5.3MB/s"
+      name: "\U0001F1E8\U0001F1E6CA_1|21.7MB/s"
       port: 1270
       server: 178.93.212.8
       servername: xmfhlpy.com
@@ -86,7 +102,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EE\U0001F1F9IT_2|2.6MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_2|1.9MB/s"
       port: 11371
       server: 202.50.253.141
       servername: xmfhlpy.com
@@ -98,7 +114,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EE\U0001F1F9IT_3|2.4MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_3|2.8MB/s"
       port: 11371
       server: 202.50.253.96
       servername: xmfhlpy.com
@@ -110,65 +126,9 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EB\U0001F1F7FR_1|1.7MB/s"
-      network: ws
-      port: 80
-      server: 54.37.131.126
-      skip-cert-verify: false
-      tls: false
-      type: vmess
-      uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
-      ws-opts:
-        headers:
-            Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
-        path: /
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1EC\U0001F1E7GB_1|2.8MB/s"
-      network: ws
-      port: 80
-      server: 57.128.164.21
-      skip-cert-verify: false
-      tls: false
-      type: vmess
-      uuid: 256889bd-87f7-4cb5-8842-c4fe42a11829
-      ws-opts:
-        headers:
-            Host: https.http.www.net.com.ramseyv2.ir.
-        path: /d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1ED\U0001F1F0HK_1|1.9MB/s"
-      network: ws
-      port: 56780
-      server: 103.225.22.54
-      skip-cert-verify: false
-      tls: false
-      type: vmess
-      uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-      ws-opts:
-        headers:
-            Host: www.bing.com
-        path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1EF\U0001F1F5JP_1|1.9MB/s"
-      network: ws
-      port: 2082
-      server: 126.25.69.241
-      skip-cert-verify: false
-      tls: false
-      type: vmess
-      uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-      ws-opts:
-        headers:
-            Host: www.bing.com
-        path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_4|4.4MB/s"
+      name: "\U0001F1E9\U0001F1EADE_1|4.1MB/s"
       port: 1270
-      server: 173.232.186.35
+      server: 151.242.31.35
       servername: xmfhlpy.com
       skip-cert-verify: true
       tls: true
@@ -177,19 +137,31 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_5|3.6MB/s"
-      network: tcp
+      name: "\U0001F1E9\U0001F1EADE_2|1.2MB/s"
       port: 1270
-      server: 173.232.186.35
+      server: 64.204.147.62
       servername: xmfhlpy.com
+      skip-cert-verify: true
       tls: true
       type: vmess
+      udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_1|2.6MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_4|1.7MB/s"
+      port: 1270
+      server: 185.164.175.44
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1EE\U0001F1F9IT_5|3.5MB/s"
       port: 11371
-      server: 151.242.31.177
+      server: 202.50.253.60
       servername: xmfhlpy.com
       skip-cert-verify: true
       tls: true
@@ -198,9 +170,9 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_2|2.6MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_6|1.7MB/s"
       port: 1270
-      server: 64.204.147.233
+      server: 185.164.175.80
       servername: xmfhlpy.com
       skip-cert-verify: true
       tls: true
@@ -209,41 +181,9 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_3|2.6MB/s"
-      port: 1270
-      server: 64.204.147.80
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_4|2.4MB/s"
-      port: 1270
-      server: 82.153.62.171
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E8\U0001F1EDCH_1|2.4MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_7|3.6MB/s"
       port: 11371
-      server: 178.83.209.69
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_5|2.2MB/s"
-      port: 1270
-      server: 151.242.31.125
+      server: 202.50.253.87
       servername: xmfhlpy.com
       skip-cert-verify: true
       tls: true
@@ -252,9 +192,9 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_6|2.1MB/s"
-      port: 1270
-      server: 64.204.147.134
+      name: "\U0001F1EE\U0001F1F9IT_8|3.7MB/s"
+      port: 11371
+      server: 202.50.253.78
       servername: xmfhlpy.com
       skip-cert-verify: true
       tls: true
@@ -263,18 +203,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_7|2.5MB/s"
-      port: 1270
-      server: 64.204.147.98
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1F3\U0001F1F4NO_1|2.4MB/s"
+      name: "\U0001F1F3\U0001F1F4NO_1|2.5MB/s"
       port: 1270
       server: 84.75.165.26
       servername: xmfhlpy.com
@@ -285,7 +214,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F3\U0001F1F1NL_1|2.6MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_1|2.5MB/s"
       port: 1270
       server: 217.217.212.35
       servername: xmfhlpy.com
@@ -296,7 +225,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1EABE_1|2.6MB/s"
+      name: "\U0001F1E7\U0001F1EABE_1|4.2MB/s"
       port: 1270
       server: 82.152.192.52
       servername: xmfhlpy.com
@@ -307,7 +236,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_8|2.4MB/s"
+      name: "\U0001F1E9\U0001F1EADE_3|1.9MB/s"
       port: 1270
       server: 82.153.62.44
       servername: xmfhlpy.com
@@ -318,7 +247,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_9|2.6MB/s"
+      name: "\U0001F1E9\U0001F1EADE_4|4.1MB/s"
       port: 1270
       server: 87.86.208.17
       servername: xmfhlpy.com
@@ -329,7 +258,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E6\U0001F1F9AT_1|2.4MB/s"
+      name: "\U0001F1E6\U0001F1F9AT_1|1.9MB/s"
       port: 1270
       server: 82.110.60.44
       servername: xmfhlpy.com
@@ -340,7 +269,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F8\U0001F1ECSG_1|1.6MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_1|1.7MB/s"
       port: 11371
       server: 87.229.48.15
       servername: xmfhlpy.com
@@ -351,18 +280,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F8\U0001F1ECSG_2|1.6MB/s"
-      port: 1270
-      server: 87.229.48.17
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1F2\U0001F1FDMX_1|13.3MB/s"
+      name: "\U0001F1F2\U0001F1FDMX_1|2.4MB/s"
       port: 1270
       server: 151.242.20.26
       servername: xmfhlpy.com
@@ -373,7 +291,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_1|1.8MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_1|2.4MB/s"
       port: 11371
       server: 151.244.213.42
       servername: xmfhlpy.com
@@ -384,7 +302,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_2|2.2MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_2|2.0MB/s"
       port: 1270
       server: 151.244.213.26
       servername: xmfhlpy.com
@@ -395,7 +313,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_3|1.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_3|1.8MB/s"
       port: 1270
       server: 151.244.213.35
       servername: xmfhlpy.com
@@ -406,7 +324,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_4|1.8MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_4|2.4MB/s"
       port: 11371
       server: 151.244.213.60
       servername: xmfhlpy.com
@@ -417,7 +335,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_5|2.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_5|2.7MB/s"
       port: 11371
       server: 151.244.213.24
       servername: xmfhlpy.com
@@ -428,7 +346,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_6|2.2MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_6|1.9MB/s"
       port: 1270
       server: 151.244.213.53
       servername: xmfhlpy.com
@@ -439,7 +357,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_7|2.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_7|2.0MB/s"
       port: 1270
       server: 151.244.213.62
       servername: xmfhlpy.com
@@ -450,7 +368,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_8|1.5MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_8|1.9MB/s"
       port: 11371
       server: 151.244.213.51
       servername: xmfhlpy.com
@@ -461,7 +379,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_9|1.6MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_9|1.8MB/s"
       port: 11371
       server: 151.244.213.6
       servername: xmfhlpy.com
@@ -472,7 +390,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1EE\U0001F1F9IT_4|2.5MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_9|2.7MB/s"
       port: 11371
       server: 202.50.253.69
       servername: xmfhlpy.com
@@ -483,7 +401,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1ECSG_3|1.3MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_2|1.5MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -498,7 +416,7 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F8\U0001F1EASE_1|1.9MB/s"
+      name: "\U0001F1F8\U0001F1EASE_1|1.7MB/s"
       port: 1270
       server: 45.159.13.17
       servername: xmfhlpy.com
@@ -523,7 +441,7 @@ proxies:
       uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E8\U0001F1EDCH_2|2.0MB/s"
+      name: "\U0001F1E8\U0001F1EDCH_1|1.9MB/s"
       port: 1270
       server: 178.94.213.17
       servername: xmfhlpy.com
@@ -534,7 +452,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F2\U0001F1FDMX_2|5.3MB/s"
+      name: "\U0001F1F2\U0001F1FDMX_2|4.4MB/s"
       port: 11371
       server: 178.93.231.6
       servername: xmfhlpy.com
@@ -545,7 +463,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F2\U0001F1FDMX_3|5.7MB/s"
+      name: "\U0001F1F2\U0001F1FDMX_3|3.0MB/s"
       port: 1270
       server: 178.93.231.8
       servername: xmfhlpy.com
@@ -556,7 +474,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F8\U0001F1ECSG_4|2.0MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_3|1.5MB/s"
       port: 1270
       server: 91.124.168.17
       servername: xmfhlpy.com
@@ -567,7 +485,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F8\U0001F1ECSG_5|1.7MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_4|1.6MB/s"
       port: 11371
       server: 91.124.168.15
       servername: xmfhlpy.com
@@ -578,7 +496,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F8\U0001F1ECSG_6|1.6MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_5|1.1MB/s"
       port: 1270
       server: 91.124.168.8
       servername: xmfhlpy.com
@@ -589,7 +507,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F8\U0001F1ECSG_7|1.6MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_6|1.6MB/s"
       port: 11371
       server: 91.124.168.6
       servername: xmfhlpy.com
@@ -600,7 +518,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_6|5.1MB/s"
+      name: "\U0001F1FA\U0001F1F8US_4|39.7MB/s"
       port: 1270
       server: 188.208.48.8
       servername: xmfhlpy.com
@@ -611,7 +529,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_7|17.7MB/s"
+      name: "\U0001F1FA\U0001F1F8US_5|15.9MB/s"
       port: 1270
       server: 68.67.199.44
       servername: xmfhlpy.com
@@ -622,18 +540,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_10|1.9MB/s"
-      port: 11371
-      server: 64.204.147.69
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_11|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_5|2.2MB/s"
       port: 1270
       server: 64.204.147.53
       servername: xmfhlpy.com
@@ -644,7 +551,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_12|1.8MB/s"
+      name: "\U0001F1E9\U0001F1EADE_6|2.5MB/s"
       port: 1270
       server: 64.204.147.161
       servername: xmfhlpy.com
@@ -654,7 +561,7 @@ proxies:
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_8|1.1MB/s"
+      name: "\U0001F1FA\U0001F1F8US_6|1.1MB/s"
       network: tcp
       port: 443
       reality-opts:
@@ -669,7 +576,7 @@ proxies:
       uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_13|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_7|3.9MB/s"
       port: 1270
       server: 178.208.186.8
       servername: xmfhlpy.com
@@ -680,7 +587,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_9|12.6MB/s"
+      name: "\U0001F1FA\U0001F1F8US_7|6.9MB/s"
       port: 1270
       server: 193.151.161.8
       servername: xmfhlpy.com
@@ -691,7 +598,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_10|2.6MB/s"
+      name: "\U0001F1FA\U0001F1F8US_8|7.0MB/s"
       port: 1270
       server: 188.208.49.17
       servername: xmfhlpy.com
@@ -702,7 +609,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_11|1.8MB/s"
+      name: "\U0001F1FA\U0001F1F8US_9|21.2MB/s"
       port: 11371
       server: 188.208.49.15
       servername: xmfhlpy.com
@@ -713,7 +620,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_12|2.4MB/s"
+      name: "\U0001F1FA\U0001F1F8US_10|8.3MB/s"
       port: 11371
       server: 188.208.48.6
       servername: xmfhlpy.com
@@ -724,7 +631,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_13|3.9MB/s"
+      name: "\U0001F1FA\U0001F1F8US_11|6.8MB/s"
       port: 1270
       server: 188.208.49.8
       servername: xmfhlpy.com
@@ -735,7 +642,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_14|5.0MB/s"
+      name: "\U0001F1FA\U0001F1F8US_12|53.5MB/s"
       port: 11371
       server: 188.208.48.15
       servername: xmfhlpy.com
@@ -746,7 +653,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_15|12.6MB/s"
+      name: "\U0001F1FA\U0001F1F8US_13|34.7MB/s"
       port: 1270
       server: 193.151.161.17
       servername: xmfhlpy.com
@@ -757,7 +664,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_16|2.7MB/s"
+      name: "\U0001F1FA\U0001F1F8US_14|54.4MB/s"
       port: 1270
       server: 188.208.48.17
       servername: xmfhlpy.com
@@ -768,7 +675,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_17|4.7MB/s"
+      name: "\U0001F1FA\U0001F1F8US_15|53.8MB/s"
       port: 1270
       server: 188.208.48.8
       skip-cert-verify: true
@@ -778,7 +685,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_14|1.8MB/s"
+      name: "\U0001F1E9\U0001F1EADE_8|4.1MB/s"
       port: 1270
       server: 64.204.147.89
       servername: xmfhlpy.com
@@ -789,7 +696,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1FA\U0001F1F8US_18|17.8MB/s"
+      name: "\U0001F1FA\U0001F1F8US_16|6.1MB/s"
       port: 1270
       server: 68.67.199.44
       skip-cert-verify: true
@@ -799,7 +706,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_15|2.7MB/s"
+      name: "\U0001F1E9\U0001F1EADE_9|1.8MB/s"
       port: 1270
       server: 64.204.147.53
       skip-cert-verify: true
@@ -809,7 +716,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_16|1.9MB/s"
+      name: "\U0001F1E9\U0001F1EADE_10|1.7MB/s"
       port: 1270
       server: 64.204.147.89
       skip-cert-verify: true
@@ -819,17 +726,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_17|1.9MB/s"
-      port: 11371
-      server: 64.204.147.69
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_18|1.9MB/s"
+      name: "\U0001F1E9\U0001F1EADE_11|2.5MB/s"
       port: 1270
       server: 64.204.147.161
       skip-cert-verify: true
@@ -837,136 +734,21 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_19|2.0MB/s"
-      network: ws
-      port: "443"
-      server: barbered-mattocks.video-streams.org
-      servername: barbered-mattocks.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/32.0.1700.107 Safari/537.36
-        path: /ws
-      xudp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_20|2.4MB/s"
-      network: ws
-      port: "443"
-      server: imaginary-warren.video-streams.org
-      servername: imaginary-warren.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-        path: /ws
-      xudp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_21|1.1MB/s"
-      network: ws
-      port: "443"
-      server: 151.101.161.242
-      servername: barbered-mattocks.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: barbered-mattocks.video-streams.org
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.85 Safari/537.36
-        path: /ws
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_22|3.1MB/s"
-      network: ws
-      port: "443"
-      server: 140.248.145.242
-      servername: piracy-android.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: piracy-android.video-streams.org
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.106 Safari/537.36
-        path: /ws
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_23|5.0MB/s"
-      network: ws
-      port: "443"
-      server: anecdotal-part.video-streams.org
-      servername: anecdotal-part.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: anecdotal-part.video-streams.org
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
-        path: /ws
-      xudp: true
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_24|5.0MB/s"
-      network: ws
-      port: "443"
-      server: piracy-android.video-streams.org
-      servername: piracy-android.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: piracy-android.video-streams.org
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
-        path: /ws
-      xudp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1EC\U0001F1E7GB_2|2.1MB/s"
-      network: ws
-      port: "7443"
-      server: 201.24.113.15
-      servername: rockdash113.argonaft2.online
-      tls: true
-      type: vless
-      udp: true
-      uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-      ws-opts:
-        headers:
-            Host: rockdash113.argonaft2.online
-            User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko) Slackware/Chrome/12.0.742.100 Safari/534.30
-        path: /api
-    - name: "\U0001F1F3\U0001F1F1NL_2|4.1MB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_2|3.0MB/s"
       password: 04920673-035c-410d-94e4-5b1469d3fb6f
       port: 42848
       server: 91.211.27.231
       sni: 91.211.27.231
       tls: false
       type: hysteria2
-    - name: "\U0001F1E7\U0001F1F7BR_10|1.8MB/s"
-      password: 21a94b87-449a-4542-8537-af5f97599d5b
-      port: 33000
-      server: 134.65.224.86
-      sni: hy1.kipfel.dev
+    - name: "\U0001F1F3\U0001F1F1NL_3|2.7MB/s"
+      password: 04920673-035c-410d-94e4-5b1469d3fb6f
+      port: 42848
+      server: 91.211.27.231
+      skip-cert-verify: true
       tls: false
       type: hysteria2
-    - name: "\U0001F1E9\U0001F1EADE_19|4.6MB/s"
+    - name: "\U0001F1E9\U0001F1EADE_12|4.4MB/s"
       obfs: salamander
       obfs-password: 141bykif4148rtll
       password: 5wnfo81jw35128k0
@@ -976,7 +758,7 @@ proxies:
       sni: 31.76.27.151
       tls: false
       type: hysteria2
-    - name: "\U0001F1F3\U0001F1F1NL_3|5.1MB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_4|5.6MB/s"
       obfs: salamander
       obfs-password: SalamanderNL2026
       password: NL2026hy
@@ -986,7 +768,15 @@ proxies:
       sni: nl.nobelchat.ru
       tls: false
       type: hysteria2
-    - name: "\U0001F1FA\U0001F1F8US_25|2.4MB/s"
+    - name: "\U0001F1F3\U0001F1ECNG_2|1.1MB/s"
+      password: b652305a-0c63-4527-8cb3-0ea582076124
+      port: 2443
+      server: 103.97.91.17
+      skip-cert-verify: false
+      sni: la.freeguard.org
+      tls: false
+      type: hysteria2
+    - name: "\U0001F1FA\U0001F1F8US_17|2.0MB/s"
       password: b652305a-0c63-4527-8cb3-0ea582076124
       port: 2443
       server: 23.82.99.162
@@ -994,21 +784,14 @@ proxies:
       sni: dal3.freeguard.org
       tls: false
       type: hysteria2
-    - name: "\U0001F1FA\U0001F1F8US_26|2.2MB/s"
+    - name: "\U0001F1FA\U0001F1F8US_18|2.2MB/s"
       password: b652305a-0c63-4527-8cb3-0ea582076124
       port: 2443
       server: 51.81.87.73
       sni: rs6.freeguard.org
       tls: false
       type: hysteria2
-    - name: "\U0001F1F3\U0001F1F1NL_4|4.8MB/s"
-      password: d4ca9415f0eac7897472e1e5b86d2e96
-      port: 443
-      server: 50.7.38.243
-      sni: promo.betust.net
-      tls: false
-      type: hysteria2
-    - name: "\U0001F1EB\U0001F1F7FR_2|4.6MB/s"
+    - name: "\U0001F1EB\U0001F1F7FR_1|4.3MB/s"
       password: dongtaiwang.com
       port: 22000
       server: 62.210.124.146
@@ -1016,7 +799,7 @@ proxies:
       sni: www.microsoft.com
       tls: false
       type: hysteria2
-    - name: "\U0001F1F3\U0001F1F1NL_5|3.8MB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_5|3.6MB/s"
       obfs: salamander
       obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
       password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
@@ -1026,27 +809,7 @@ proxies:
       sni: api.push.apple.com
       tls: false
       type: hysteria2
-    - name: "\U0001F1F3\U0001F1F1NL_6|2.6MB/s"
-      obfs: salamander
-      obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-      password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-      port: 47751
-      server: 172.235.182.106
-      skip-cert-verify: true
-      sni: api.push.apple.com
-      tls: false
-      type: hysteria2
-    - name: "\U0001F1F3\U0001F1F1NL_7|2.6MB/s"
-      obfs: salamander
-      obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-      password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-      port: 47751
-      server: 172.239.237.61
-      skip-cert-verify: true
-      sni: api.push.apple.com
-      tls: false
-      type: hysteria2
-    - name: "\U0001F1E9\U0001F1EADE_20|1.3MB/s"
+    - name: "\U0001F1E9\U0001F1EADE_13|1.5MB/s"
       obfs: salamander
       obfs-password: Telegram@vpnjey
       password: vpnjeY
@@ -1056,25 +819,26 @@ proxies:
       sni: de2.jey.cc.cd
       tls: false
       type: hysteria2
-    - name: ❓Other_2|1.1MB/s
+    - client-fingerprint: chrome
+      name: "\U0001F1EC\U0001F1E7GB_1|1.3MB/s"
       network: ws
-      port: 22573
-      server: 84.235.244.108
-      servername: uae.unixzone.us
-      tls: false
+      port: 7443
+      server: 201.24.113.15
+      servername: rockdash113.argonaft2.online
+      tls: true
       type: vless
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+      uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
       ws-opts:
         headers:
-            Host: uae.unixzone.us
-        path: /
-    - name: "\U0001F1EC\U0001F1E7GB_3|3.6MB/s"
+            Host: rockdash113.argonaft2.online
+        path: /api
+    - name: "\U0001F1EC\U0001F1E7GB_2|3.1MB/s"
       port: 4443
       server: 57.129.131.200
       tls: false
       type: vless
       uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-    - name: "\U0001F1F0\U0001F1F7KR_1|1.2MB/s"
+    - name: "\U0001F1F0\U0001F1F7KR_1|1.6MB/s"
       network: ws
       port: 25555
       server: 152.69.226.63
@@ -1086,7 +850,7 @@ proxies:
     - client-fingerprint: firefox
       grpc-opts:
         grpc-service-name: 138-124-86-230-sslip-io
-      name: "\U0001F1F8\U0001F1EASE_2|2.4MB/s"
+      name: "\U0001F1F8\U0001F1EASE_2|2.5MB/s"
       network: grpc
       port: 48115
       server: 138.124.86.230
@@ -1094,7 +858,7 @@ proxies:
       tls: true
       type: vless
       uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-    - name: "\U0001F1F8\U0001F1ECSG_8|1.6MB/s"
+    - name: "\U0001F1F8\U0001F1ECSG_7|1.6MB/s"
       network: ws
       port: 45119
       server: 138.2.102.168
@@ -1105,7 +869,7 @@ proxies:
         headers:
             Host: 138.2.102.168
         path: /
-    - name: "\U0001F1FA\U0001F1F8US_27|5.9MB/s"
+    - name: "\U0001F1FA\U0001F1F8US_19|1.3MB/s"
       network: ws
       port: 52709
       server: 129.146.20.52
@@ -1116,201 +880,22 @@ proxies:
         headers:
             Host: 129.146.20.52
         path: /
-    - name: "\U0001F1FB\U0001F1F3VN_1|1.5MB/s"
-      port: 2086
-      server: 150.95.109.109
-      tls: false
-      type: vless
-      uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
     - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1E8\U0001F1E6CA_2|1.1MB/s"
-      network: tcp
-      port: 34038
-      server: prem-n1.go-cdn.dev
-      servername: prem.pythoncdn.com
-      skip-cert-verify: true
-      tfo: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: ❓Other_3|1.1MB/s
-      network: tcp
-      port: 34038
-      server: prem-n1.go-cdn.dev
-      servername: prem.pythoncdn.com
-      skip-cert-verify: true
-      tfo: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
-    - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-      http-opts:
-        headers:
-            Host:
-                - tgju.org
-        method: GET
-        path:
-            - /api/v1/stream
-      name: "\U0001F1E9\U0001F1EADE_21|1.5MB/s"
-      network: http
-      port: 80
-      server: grs3.camellora1.ir
-      tls: false
-      type: vless
-      udp: true
-      uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-    - alpn:
-        - h3
-        - h2
-        - http/1.1
-      client-fingerprint: firefox
-      encryption: mlkem768x25519plus.random.0rtt.100-111-1111.75-0-111.50-0-3333.mdSQTZfHpeJwWktn1pQYlqSNWCTFRAckkllAh7zAnzxxAEVlXVAw76ZANNeCc_GyNSaKiiYl_9yV8uNrBrg-9-hxoElTxsGj6ehJgsgNWXUApvF66shXkUy1lLec34PJRby5a_JQComUGyCLPPkNIUqaAsyprcF-48uX4KWWtde0HtGFaZjPSApTREWFcwak9yiuSTabdtVeB9BBaqDPXFBMuFg9cLmbNUmhfaGX6fl45YgTu6pT0lo7wrXJ6dom9JM6EipinBFOZ0lyxfXJl-WprPhCngrI78NPQnwVypi6bnWWpOyXnlF7fLIxSJZcvGRhYPNfaxi9yShPqdgI5YpCrNIBjnkjleMpDQehk0FUo7ys6Fd5FRCUlXIcmXVKMMFvy5dU4PBsP-TId5wzZ2Wjj_ae1EOg32w5nYRADyZQHZlIdlWxEhdYXjlsY7VKJ7yMjbEvs2p_XcyGQ8fCMVCu0ktcJhohd3Y18osaDpyVuVklvMW6SKwB2cNvnJYTF-YhcaF--7NZCOIpVAW6AnVGUlMj-5yMNETF_rtOeAhn1gjKhFGAUsEy1TIC2bZqqzacqIFnbzpKc8hF7UxnjiVnyRURpMVTUgGWOnMf53qCYsC7eve5X-Q8cryWYJhRWYrK42whamexghKx3opDIanDBva3qByu8EyZThCJlLFMyPrM7ceJB0d3S3TNXIByJhGYHiiKw6cykXACipjAfzwX1rbBA3w2oJAAswXPM4k9WEJw6ot8ORNJ-JBgQNa6juudQOMwaqGPatWrG7qEiPQChdEi2oBF73vJisyooxjJ-XFv-nRFNQDOiDSnaYEclkRpg7VQ8aFoUdKKsTJuDKV1z9ywJsUywdlRKARMmKpdXHM9ExYiGzQe8TuRfWzEx3EGxBByyjW4MdHFWFFjOVps4qrLj4M8JqtyWZpHr9GqO-qj-1rHfrap_pGqDdseHiqFdHC5AGiDctUcX0cUslO2yKYRPxnPq4dw6_jLeSJd0BqMgnlMHCY3dgywmytR-bmFLNknkSxxN9ySXXJxARaU5JWI1UpKX5PPiTzNzDi-OCeZmEsDZmFoJAEm9QM4vTdWFqeMOpOcCZypO3yMOyqBaHJKJaArU8RGTZLBqbMOgfpuj8vI7jySrTdWBXhjqzFNcnUEpkM3UgoS0WqfPsY-wCll5wu1-vmv3cm3TtqANMFT1DdQvoBdleKhIOUv5cBL5kx5aXcXVICsuHOU38xnrzFyBCgKurV6m7gInXimq2VsyahWrcpvZnd_Y7AfixVPxDmCbDcNQzRvCdKH1AOOHPmlL2i2EtJOsPusIRwa2gW0dwiYaNq8GjabugXIGMNE39wcSKRa7gQaTaQZsEqnwlbBvVDO9RBggKhY2Uiqpcoz7inFJtRveaooStqd_JRzVuVy28PKzjY0HzGVlCOK2mQCevKaPaUdV6DJyNhKMppj8RW_lXQv-ox7ZhpDWesv7zzOJKsfYYyz9HFNDuKUuQFwCcadswAXJ5oIiXFkHCeUFaOZ4HmXkwevWQCWZBJOVqDC7UBqkrxJJTBwNhZk7cLBxbpeVlzhqfJu8Pg
-      name: "\U0001F1E9\U0001F1EADE_22|3.0MB/s"
+      name: "\U0001F1F8\U0001F1EASE_3|4.5MB/s"
       network: xhttp
       port: 443
-      server: 208.103.161.98
-      servername: static.zeduium.com
+      server: 52.84.150.167
+      servername: sh.zyrpaketsalam.online
       tls: true
       type: vless
       udp: true
-      uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+      uuid: 65e817bd-d972-489d-865c-1a165dee79df
       xhttp-opts:
-        mode: auto
-        path: /assets/v3/k9Tq4mZx7Lp2
-        uplink-http-method: POST
-        x-padding-bytes: 30-950
-        x-padding-key: stream-id
-        x-padding-method: tokenish
-        x-padding-obfs-mode: true
-        x-padding-placement: query
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1EA\U0001F1F8ES_2|2.4MB/s"
-      port: 11371
-      server: 151.247.78.6
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alpn:
-        - h2
-      client-fingerprint: chrome
-      name: "\U0001F1F5\U0001F1F1PL_1|2.8MB/s"
-      network: xhttp
-      port: 2053
-      server: 179.253.95.188
-      servername: streamlive.portal-guard.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-      xhttp-opts:
-        host: streamlive.portal-guard.com
-        mode: auto
-        path: /assets/stream-7e92c4/
-    - client-fingerprint: chrome
-      name: "\U0001F1F5\U0001F1F1PL_2|2.1MB/s"
-      network: xhttp
-      port: 2053
-      server: 179.253.95.160
-      servername: streamlive.portal-guard.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
-      xhttp-opts:
-        host: streamlive.portal-guard.com
-        mode: auto
-        path: /assets/stream-7e92c4/
-    - client-fingerprint: firefox
-      name: "\U0001F1F5\U0001F1F1PL_3|2.1MB/s"
-      network: xhttp
-      port: 2053
-      server: 179.253.95.160
-      servername: streamlive.portal-guard.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: fbbdf872-2537-4cb3-bcf8-0b754789a7c2
-      xhttp-opts:
-        host: streamlive.portal-guard.com
-        mode: auto
-        path: /assets/stream-7e92c4/
-    - alpn:
-        - h3
-      auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-      down: 200
-      name: "\U0001F1F3\U0001F1F1NL_8|4.8MB/s"
-      obfs: salamander
-      obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-      password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-      port: 47751
-      server: 172.233.38.94
-      skip-cert-verify: true
-      sni: api.push.apple.com
-      type: hysteria2
-      udp: true
-      up: 100
-    - alpn:
-        - h2
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      fingerprint: e1eb6d676f7cd067c43bcfa424dba72c0f6f51a37c64ccd7297c5d8a74c8f6be
-      name: "\U0001F1E9\U0001F1EADE_23|2.5MB/s"
-      network: tcp
-      port: 443
-      server: g-input-1.kryvento.ir
-      servername: g-output-1.kryvento.ir
-      tls: true
-      type: vless
-      udp: true
-      uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+        host: sh.zyrpaketsalam.online
+        mode: packet-up
+        path: /api/sync/v3
       xudp: true
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1EA\U0001F1F8ES_3|2.5MB/s"
-      network: tcp
-      port: 11371
-      server: 151.247.78.6
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-      xudp: true
-    - alpn:
-        - h2
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1E7\U0001F1FEBY_1|2.4MB/s"
-      network: xhttp
-      port: 443
-      server: 134.17.14.124
-      servername: byw-2.avito.business
-      tls: true
-      type: vless
-      udp: true
-      uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
-      xhttp-opts:
-        mode: stream-one
-        path: /api/v2/upload/8a3f1c5be24d2854
-        reuse-settings:
-            h-keep-alive-period: 45
-            h-max-request-times: 1200-1800
-            h-max-reusable-secs: 3600-6000
-            max-connections: "2"
-      xudp: true
-    - name: "\U0001F1E8\U0001F1E6CA_3|4.1MB/s"
+    - name: "\U0001F1E8\U0001F1E6CA_2|4.4MB/s"
       obfs: salamander
       obfs-password: KCxd7iT2uwrrWvLM
       password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
@@ -1321,114 +906,32 @@ proxies:
       type: hysteria2
       x-toolall-mihomo: true
     - client-fingerprint: chrome
-      name: "\U0001F1F5\U0001F1F1PL_4|1.7MB/s"
-      network: xhttp
-      port: 2053
-      server: 179.253.95.183
-      servername: streamlive.portal-guard.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-      xhttp-opts:
-        host: streamlive.portal-guard.com
-        mode: auto
-        path: /assets/stream-7e92c4/
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_28|2.8MB/s"
-      network: ws
-      port: 443
-      server: 146.75.37.242
-      servername: anecdotal-part.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: anecdotal-part.video-streams.org
-            User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
-        path: /ws
-      xudp: true
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_24|2.4MB/s"
-      port: 1270
-      server: 64.204.147.62
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_25|2.6MB/s"
-      port: 1270
-      server: 151.242.31.35
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-      http-opts:
-        headers:
-            Host:
-                - tgju.org
-        method: GET
-        path:
-            - /api/v1/stream
-      name: "\U0001F1E9\U0001F1EADE_26|2.6MB/s"
-      network: http
+      name: "\U0001F1EA\U0001F1F8ES_3|4.1MB/s"
+      network: tcp
       port: 80
-      server: grs2.camellora1.ir
+      server: 51.49.159.228
+      servername: 51.49.159.228
       tls: false
       type: vless
       udp: true
-      uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1EC\U0001F1E7GB_4|1.6MB/s"
-      port: 1270
-      server: 149.7.16.241
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: "\U0001F1EE\U0001F1F9IT_5|1.6MB/s"
-      port: 1270
-      server: 185.164.175.44
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      name: ❓Other_4|1.1MB/s
+      uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
+      ws-opts:
+        path: /
+    - client-fingerprint: firefox
+      name: "\U0001F1F1\U0001F1FBLV_1|2.5MB/s"
       network: ws
-      port: 443
-      server: 146.75.37.242
-      servername: joyfuller-altruists.quick-cdn.net
+      port: 2083
+      server: 31.76.104.19
+      servername: onecloudstream.com
       tls: true
       type: vless
       udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+      uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
       ws-opts:
-        headers:
-            Host: joyfuller-altruists.quick-cdn.net
-        path: /ws
+        path: /vless-ws
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: ❓Other_5|1.8MB/s
+      name: "\U0001F1E7\U0001F1EABE_2|2.6MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -1440,7 +943,7 @@ proxies:
       type: vless
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       x-toolall-mihomo: true
-    - name: "\U0001F1E9\U0001F1EADE_27|4.8MB/s"
+    - name: "\U0001F1E9\U0001F1EADE_14|3.3MB/s"
       obfs: salamander
       obfs-password: 3EVwb0oCVHdstdqF
       password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
@@ -1450,7 +953,7 @@ proxies:
       sni: vpn.local
       type: hysteria2
       x-toolall-mihomo: true
-    - name: "\U0001F1EF\U0001F1F5JP_2|2.5MB/s"
+    - name: "\U0001F1EF\U0001F1F5JP_1|2.3MB/s"
       network: ws
       port: 52923
       server: 140.245.91.236
@@ -1460,55 +963,21 @@ proxies:
         headers:
             host: 140.245.91.236:52923
         path: /
-    - client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: grpc-yandex
-      name: "\U0001F1F3\U0001F1F1NL_9|4.5MB/s"
-      network: grpc
-      packet-encoding: xudp
-      port: 443
-      reality-opts:
-        public-key: 8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho
-        short-id: 2f49bccf11150ef2
-      server: 45.93.32.157
-      servername: pictures.assetdeliverynet.com
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EADE_15|2.5MB/s"
+      port: 1270
+      server: 82.153.62.171
+      servername: xmfhlpy.com
+      skip-cert-verify: true
       tls: true
-      type: vless
-      uuid: 095449e5-bd3d-41d6-9166-347774880281
-      x-toolall-mihomo: true
-    - client-fingerprint: edge
-      flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_3|2.8MB/s"
-      port: 8443
-      reality-opts:
-        public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-        short-id: 6ba85179e30d4fc2
-      server: 164.138.2.35
-      servername: apple.com
-      skip-cert-verify: false
-      sni: apple.com
-      tls: true
-      type: vless
+      type: vmess
       udp: true
-      uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
-      x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_10|2.2MB/s"
-      network: tcp
-      port: 2095
-      reality-opts:
-        public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
-        short-id: 4cc13b9ea2272f0e
-      server: 201.58.153.66
-      servername: igra.njservice.ru
-      tls: true
-      type: vless
-      uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1F2\U0001F1FDMX_4|5.8MB/s|Z001-260618"
+      name: "\U0001F1F2\U0001F1FDMX_4|4.7MB/s|Z001-260618"
       network: tcp
       port: 1270
       server: 151.242.20.26
@@ -1522,7 +991,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
-      name: "\U0001F1F0\U0001F1FFKZ_1|1.0MB/s"
+      name: "\U0001F1F0\U0001F1FFKZ_1|1.1MB/s"
       network: tcp
       port: 10443
       reality-opts:
@@ -1534,173 +1003,9 @@ proxies:
       type: vless
       uuid: be0b86c7-0784-4f34-8776-10f8410d9220
       x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_28|1.4MB/s"
-      port: 443
-      reality-opts:
-        public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-        short-id: 569eb4ca6edbd45f
-      server: de2.lalibobi.online
-      servername: rheinmode.rtxownerez.com
-      tls: true
-      type: vless
-      uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-      x-toolall-mihomo: true
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_29|4.4MB/s|M003-260806"
-      network: ws
-      packet-encoding: xudp
-      port: 443
-      server: adheres-scruple.quick-cdn.net
-      servername: adheres-scruple.quick-cdn.net
-      sub_tag: M003-260806
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: adheres-scruple.quick-cdn.net
-            User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.10 (KHTML, like Gecko) Chrome/8.0.552.237 Safari/534.10
-        path: /ws
-      x-toolall-mihomo: true
-      xudp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_30|1.4MB/s"
-      network: ws
-      port: 443
-      server: joyfuller-altruists.quick-cdn.net
-      servername: joyfuller-altruists.quick-cdn.net
-      skip-cert-verify: false
-      sni: joyfuller-altruists.quick-cdn.net
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: joyfuller-altruists.quick-cdn.net
-        path: /ws
-      x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_31|1.7MB/s"
-      network: ws
-      port: 443
-      server: imaginary-warren.video-streams.org
-      servername: imaginary-warren.video-streams.org
-      skip-cert-verify: false
-      sni: imaginary-warren.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: imaginary-warren.video-streams.org
-        path: /ws
-      x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_32|3.4MB/s"
-      network: ws
-      packet-encoding: xudp
-      port: 443
-      server: guessable-turnpikes.cdn-content.com
-      servername: guessable-turnpikes.cdn-content.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: guessable-turnpikes.cdn-content.com
-        path: /ws
-      x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_33|3.2MB/s"
-      network: ws
-      port: 443
-      server: anecdotal-part.video-streams.org
-      servername: anecdotal-part.video-streams.org
-      skip-cert-verify: false
-      sni: anecdotal-part.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: anecdotal-part.video-streams.org
-        path: /ws
-      x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_34|1.9MB/s"
-      network: ws
-      port: 443
-      server: barbered-mattocks.video-streams.org
-      servername: barbered-mattocks.video-streams.org
-      skip-cert-verify: false
-      sni: barbered-mattocks.video-streams.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: barbered-mattocks.video-streams.org
-        path: /ws
-      x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_35|1.4MB/s"
-      network: ws
-      port: 443
-      server: sparkling-gadabout.quick-cdn.net
-      servername: sparkling-gadabout.quick-cdn.net
-      skip-cert-verify: false
-      sni: sparkling-gadabout.quick-cdn.net
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: sparkling-gadabout.quick-cdn.net
-        path: /ws
-      x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_36|1.4MB/s"
-      network: ws
-      port: 443
-      server: joyfuller-altruists.quick-cdn.net
-      servername: joyfuller-altruists.quick-cdn.net
-      tls: true
-      type: vless
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: joyfuller-altruists.quick-cdn.net
-        path: /ws
-      x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      name: "\U0001F1FA\U0001F1F8US_37|1.3MB/s"
-      network: ws
-      port: 443
-      server: sparkling-gadabout.quick-cdn.net
-      servername: sparkling-gadabout.quick-cdn.net
-      tls: true
-      type: vless
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: sparkling-gadabout.quick-cdn.net
-        path: /ws
-      x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_29|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_16|4.2MB/s"
       port: 1270
       server: 151.242.31.8
       servername: xmfhlpy.com
@@ -1712,7 +1017,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_30|2.7MB/s"
+      name: "\U0001F1E9\U0001F1EADE_17|1.4MB/s"
       port: 1270
       server: 151.242.31.152
       servername: xmfhlpy.com
@@ -1721,7 +1026,19 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_31|1.8MB/s"
+      name: "\U0001F1E9\U0001F1EADE_18|2.8MB/s"
+      port: 11371
+      server: 151.242.31.177
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      x-toolall-mihomo: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EADE_19|2.7MB/s"
       port: 1270
       server: 64.204.147.53
       servername: xmfhlpy.com
@@ -1734,7 +1051,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_11|2.2MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_10|2.5MB/s"
       port: 11371
       server: 151.244.213.24
       servername: xmfhlpy.com
@@ -1747,7 +1064,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_32|2.0MB/s"
+      name: "\U0001F1E9\U0001F1EADE_20|1.8MB/s"
       port: 1270
       server: 64.204.147.251
       servername: xmfhlpy.com
@@ -1756,7 +1073,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_12|2.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_11|2.4MB/s"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -1770,7 +1087,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_13|2.3MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_12|1.8MB/s"
       port: 1270
       server: 151.244.213.17
       servername: xmfhlpy.com
@@ -1783,7 +1100,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_14|2.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_13|1.7MB/s"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -1799,7 +1116,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_15|2.0MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_14|1.8MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -1813,7 +1130,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_33|1.3MB/s"
+      name: "\U0001F1E9\U0001F1EADE_21|2.8MB/s"
       port: 1270
       server: 64.204.147.89
       servername: xmfhlpy.com
@@ -1826,7 +1143,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_16|1.4MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_15|1.7MB/s"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -1842,7 +1159,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_34|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_22|1.6MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -1854,24 +1171,9 @@ proxies:
       type: vless
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       x-toolall-mihomo: true
-    - client-fingerprint: firefox
-      name: "\U0001F1FA\U0001F1F8US_38|3.0MB/s"
-      network: ws
-      packet-encoding: xudp
-      port: 443
-      server: 151.101.1.242
-      servername: anecdotal-part.video-streams.org
-      tls: true
-      type: vless
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: anecdotal-part.video-streams.org
-        path: /ws
-      x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_17|1.4MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_16|1.7MB/s"
       network: tcp
       packet-encoding: xudp
       port: 52014
@@ -1886,7 +1188,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_35|2.6MB/s"
+      name: "\U0001F1E9\U0001F1EADE_23|2.8MB/s"
       port: 1270
       server: 151.242.31.170
       servername: xmfhlpy.com
@@ -1895,7 +1197,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_18|1.4MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_17|1.6MB/s"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -1912,7 +1214,7 @@ proxies:
       country: "\U0001F1FA\U0001F1F8US"
       h2-opts: {}
       http-opts: {}
-      name: "\U0001F1E9\U0001F1EADE_36|1.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_24|2.8MB/s"
       network: tcp
       port: 1270
       server: 64.204.147.89
@@ -1923,7 +1225,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_37|3.4MB/s"
+      name: "\U0001F1E9\U0001F1EADE_25|4.0MB/s"
       port: 1270
       server: 151.242.31.62
       servername: xmfhlpy.com
@@ -1932,7 +1234,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_19|2.6MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_18|1.8MB/s"
       port: 11371
       server: 151.244.213.15
       servername: xmfhlpy.com
@@ -1945,35 +1247,16 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_20|2.0MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_19|1.8MB/s"
       port: 11371
       server: 151.244.213.60
       skip-cert-verify: true
       tls: true
       type: vmess
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: firefox
-      name: "\U0001F1FA\U0001F1F8US_39|1.7MB/s|M003-260806"
-      network: ws
-      packet-encoding: xudp
-      port: 443
-      server: 151.101.129.242
-      servername: joyfuller-altruists.quick-cdn.net
-      sub_tag: M003-260806
-      tls: true
-      type: vless
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      ws-opts:
-        headers:
-            Host: joyfuller-altruists.quick-cdn.net
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-        path: /ws
-      x-toolall-mihomo: true
-      xudp: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_21|2.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_20|2.4MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -1987,7 +1270,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_22|2.0MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_21|2.0MB/s"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -2003,7 +1286,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_23|2.2MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_22|2.4MB/s"
       port: 11371
       server: 151.244.213.33
       servername: xmfhlpy.com
@@ -2012,7 +1295,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
-      name: "\U0001F1EA\U0001F1F8ES_4|1.0MB/s"
+      name: "\U0001F1EA\U0001F1F8ES_4|2.7MB/s"
       network: tcp
       packet-encoding: xudp
       port: 443
@@ -2027,7 +1310,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_24|1.9MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_23|2.5MB/s"
       port: 1270
       server: 151.244.213.62
       skip-cert-verify: true
@@ -2037,7 +1320,7 @@ proxies:
     - alterId: 0
       cipher: auto
       client-fingerprint: chrome
-      name: "\U0001F1E7\U0001F1F7BR_25|2.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_24|2.3MB/s"
       port: 1270
       server: 151.244.213.8
       servername: xmfhlpy.com
@@ -2050,7 +1333,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_26|2.2MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_25|1.8MB/s"
       port: 1270
       server: 151.244.213.8
       servername: xmfhlpy.com
@@ -2059,7 +1342,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_38|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_26|2.7MB/s"
       port: 1270
       server: 136.176.124.8
       servername: xmfhlpy.com
@@ -2068,7 +1351,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E9\U0001F1EADE_39|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_27|2.8MB/s"
       port: 11371
       server: 136.176.125.6
       servername: xmfhlpy.com
@@ -2079,7 +1362,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_27|1.4MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_26|2.6MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -2093,7 +1376,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E8\U0001F1EDCH_3|1.8MB/s"
+      name: "\U0001F1E8\U0001F1EDCH_2|3.5MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -2107,7 +1390,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_28|1.5MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_27|1.7MB/s"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -2121,7 +1404,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_29|2.3MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_28|2.1MB/s"
       port: 11371
       server: 151.244.213.6
       servername: xmfhlpy.com
@@ -2134,7 +1417,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_30|1.9MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_29|2.4MB/s"
       port: 1270
       server: 151.244.213.44
       servername: xmfhlpy.com
@@ -2146,7 +1429,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_31|1.9MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_30|2.4MB/s"
       port: 11371
       server: 151.244.213.33
       skip-cert-verify: true
@@ -2156,7 +1439,7 @@ proxies:
     - alterId: 0
       cipher: auto
       client-fingerprint: chrome
-      name: "\U0001F1E7\U0001F1F7BR_32|1.8MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_31|2.5MB/s"
       port: 11371
       server: 151.244.213.33
       servername: xmfhlpy.com
@@ -2169,7 +1452,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1EA\U0001F1F8ES_5|2.1MB/s"
+      name: "\U0001F1EA\U0001F1F8ES_5|2.4MB/s"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -2185,7 +1468,7 @@ proxies:
       country: "\U0001F1FA\U0001F1F8US"
       h2-opts: {}
       http-opts: {}
-      name: "\U0001F1E9\U0001F1EADE_40|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_28|2.5MB/s"
       network: tcp
       port: 1270
       server: 64.204.147.53
@@ -2199,7 +1482,7 @@ proxies:
       country: "\U0001F1FA\U0001F1F8US"
       h2-opts: {}
       http-opts: {}
-      name: "\U0001F1E9\U0001F1EADE_41|2.0MB/s"
+      name: "\U0001F1E9\U0001F1EADE_29|3.9MB/s"
       network: tcp
       port: 1270
       server: 64.204.147.161
@@ -2208,23 +1491,9 @@ proxies:
       type: vmess
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       x-toolall-mihomo: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F5\U0001F1F1PL_5|1.8MB/s"
-      network: tcp
-      port: 8080
-      reality-opts:
-        public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
-        short-id: 4cc13b9ea2272f0e
-      server: 91.108.249.147
-      servername: igra.njservice.ru
-      tls: true
-      type: vless
-      uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
-      x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1F7BR_33|2.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_32|2.4MB/s"
       port: 52014
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -2239,7 +1508,7 @@ proxies:
       x-toolall-mihomo: true
     - alterId: 0
       cipher: auto
-      name: "\U0001F1E7\U0001F1F7BR_34|2.1MB/s"
+      name: "\U0001F1E7\U0001F1F7BR_33|1.7MB/s"
       port: 1270
       server: 151.244.213.17
       servername: xmfhlpy.com
@@ -2251,7 +1520,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_42|2.0MB/s"
+      name: "\U0001F1E9\U0001F1EADE_30|2.2MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -2265,7 +1534,7 @@ proxies:
       x-toolall-mihomo: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_43|2.8MB/s"
+      name: "\U0001F1E9\U0001F1EADE_31|2.5MB/s"
       network: tcp
       port: 52014
       reality-opts:
@@ -2277,8 +1546,21 @@ proxies:
       type: vless
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       x-toolall-mihomo: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EADE_32|2.7MB/s"
+      port: 1270
+      server: 64.204.147.98
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      x-toolall-mihomo: true
     - client-fingerprint: chrome
-      name: "\U0001F1F8\U0001F1ECSG_9|1.7MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_8|1.5MB/s"
+      network: tcp
       password: UX82473651
       port: "443"
       server: 45.135.228.80
@@ -2286,31 +1568,11 @@ proxies:
       sni: faithful-lemming.otter826.click
       type: trojan
       udp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1E9\U0001F1EADE_44|2.0MB/s"
-      network: tcp
-      password: hgjkkjk66-vpnjantit.com
-      port: "8443"
-      server: 13.143.171.36
-      skip-cert-verify: false
-      sni: be1.vpnjantit.com
-      type: trojan
-      udp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1E9\U0001F1EADE_45|2.5MB/s"
-      network: tcp
-      password: hgjkkjk66-vpnjantit.com
-      port: "8443"
-      server: be1.vpnjantit.com
-      skip-cert-verify: false
-      sni: be1.vpnjantit.com
-      type: trojan
-      udp: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1E8\U0001F1E6CA_4|4.9MB/s"
+      name: "\U0001F1E8\U0001F1E6CA_3|20.6MB/s"
       network: ws
       port: "443"
       server: 3.96.230.43
@@ -2322,26 +1584,12 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.181 Safari/537.36
         path: /Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc
       xudp: true
     - client-fingerprint: chrome
-      name: "\U0001F1E9\U0001F1EADE_46|2.3MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
-        short-id: 08485ad122fafbd5
-      server: 82.24.154.22
-      servername: f3b21at.de23.hopnode.icu
-      tls: true
-      type: vless
-      udp: true
-      uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
-      xudp: true
-    - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1E9\U0001F1EADE_47|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_33|2.7MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2355,8 +1603,9 @@ proxies:
       uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
       xudp: true
     - client-fingerprint: chrome
+      encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_48|1.1MB/s"
+      name: "\U0001F1E9\U0001F1EADE_34|2.2MB/s"
       network: tcp
       port: "11443"
       reality-opts:
@@ -2372,7 +1621,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_40|1.3MB/s"
+      name: "\U0001F1FA\U0001F1F8US_20|1.0MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2385,35 +1634,24 @@ proxies:
       udp: true
       uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
       xudp: true
-    - encryption: none
-      name: "\U0001F1E9\U0001F1EADE_49|2.6MB/s"
-      network: ws
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1ECSG_9|1.4MB/s"
+      network: tcp
       port: "443"
-      server: 91.107.246.183
+      reality-opts:
+        public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+        short-id: 52cec7b7cc6880ad
+      server: 163.128.99.186
+      servername: www.apple.com
+      tls: true
       type: vless
       udp: true
-      uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.162 Safari/537.36
-        path: /
-      xudp: true
-    - encryption: none
-      name: "\U0001F1E9\U0001F1EADE_50|2.6MB/s"
-      network: ws
-      port: "443"
-      server: london1.herfeishoo20.com
-      type: vless
-      udp: true
-      uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX2 Build/HUAWEITRT-LX2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/59.0.3071.125 Mobile Safari/537.36
-        path: /
+      uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
       xudp: true
     - client-fingerprint: chrome
+      encryption: none
       flow: xtls-rprx-vision
       name: "\U0001F1EA\U0001F1F8ES_6|2.4MB/s"
       network: tcp
@@ -2428,27 +1666,11 @@ proxies:
       udp: true
       uuid: 12c53e32-e589-47d6-b857-e4132294f767
       xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1EASE_3|1.7MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
-        short-id: e496f788cd4b7402
-      server: 79.108.164.182
-      servername: swe.srv.hiddenmedia.pw
-      tls: true
-      type: vless
-      udp: true
-      uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
-      xudp: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_41|4.9MB/s"
+      name: "\U0001F1FA\U0001F1F8US_21|2.9MB/s"
       network: ws
       port: "443"
       server: 44.227.253.200
@@ -2460,45 +1682,27 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.86 Safari/537.36
         path: /Cpanel/Api/Logs/key=lnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0
       xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_42|14.5MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8
-        short-id: ""
-      server: 47.251.25.74
-      servername: www.amazon.com
-      tls: true
+    - encryption: none
+      name: "\U0001F1FA\U0001F1F8US_22|13.4MB/s"
+      network: ws
+      port: "80"
+      server: 3h-unitedstates1.09vpn.com
       type: vless
       udp: true
-      uuid: 18805ff3-b420-45de-af18-93be14024ae8
+      uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+      ws-opts:
+        headers:
+            Host: 3h-unitedstates1.09vpn.com
+            User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; A37fw Build/LMY47V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+        path: /vless/
       xudp: true
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: ❓Other_6|1.8MB/s
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: U98P9CypcbX3kw7CtFwn_comcSe4Pxz6XDXep6WIzj0
-        short-id: fdf99e88129d7503
-      server: 5.8.34.15
-      servername: www.ubuntu.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 196beede-f025-40e9-9843-94837d021dcd
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_43|13.7MB/s"
+      name: "\U0001F1FA\U0001F1F8US_23|6.6MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2515,7 +1719,7 @@ proxies:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1EC\U0001F1E7GB_5|2.6MB/s"
+      name: ❓Other_1|2.4MB/s
       network: ws
       port: "443"
       server: 51.24.252.205
@@ -2526,29 +1730,28 @@ proxies:
       uuid: 1d00151e-a3c7-479a-877a-0aac4011c6cb
       ws-opts:
         headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
+            Host: /?TELEGRAM--BYA--CHANEL---@V2ray_AM---@V2ray_AM---@V2ray_AM---@V2ray_AM---@V2ray_AM---@V2ray_AM---@V2ray_AM
+            User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi Note 5A Build/N2G47H; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
         path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
       xudp: true
     - client-fingerprint: chrome
-      encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_51|2.5MB/s"
+      name: "\U0001F1FA\U0001F1F8US_24|19.7MB/s"
       network: tcp
-      port: "8443"
+      port: "443"
       reality-opts:
-        public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-        short-id: 8f3c6e2a1b5d4f09
-      server: 48.102.35.157
-      servername: tradingview.com
+        public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+        short-id: a3a578ab
+      server: 185.95.231.156
+      servername: www.apple.com
       tls: true
       type: vless
       udp: true
-      uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+      uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1EEFI_1|1.4MB/s"
+      name: "\U0001F1EB\U0001F1EEFI_1|1.7MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2562,8 +1765,9 @@ proxies:
       uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
       xudp: true
     - client-fingerprint: chrome
+      encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1EASE_4|2.8MB/s"
+      name: "\U0001F1F8\U0001F1EASE_4|2.9MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2576,10 +1780,43 @@ proxies:
       udp: true
       uuid: 250452e6-803f-46f8-b6ab-8859106bcd8b
       xudp: true
+    - alpn:
+        - h2
+      client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F3\U0001F1F1NL_6|1.7MB/s"
+      network: xhttp
+      port: "443"
+      server: 196.240.4.36
+      servername: 267ace9f.ferrin.uk
+      tls: true
+      type: vless
+      udp: true
+      uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+      xhttp-opts:
+        mode: auto
+        path: /
+      xudp: true
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_44|5.6MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_10|1.9MB/s"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
+        short-id: 1e9a49dd374c1191
+      server: 82.118.16.189
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_25|4.7MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2595,39 +1832,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_11|2.7MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
-        short-id: ba451acdec853fb8
-      server: 3635cct.nl20.h1clayd.shop
-      servername: 3635cct.nl20.h1clayd.shop
-      tls: true
-      type: vless
-      udp: true
-      uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_12|2.4MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
-        short-id: ba451acdec853fb8
-      server: 84.75.64.78
-      servername: 3635cct.nl20.h1clayd.shop
-      tls: true
-      type: vless
-      udp: true
-      uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1EASE_5|1.7MB/s"
+      name: "\U0001F1F8\U0001F1EASE_5|1.6MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2642,23 +1847,8 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F3\U0001F1F1NL_13|2.6MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
-        short-id: a1b2c3d4
-      server: 2.59.183.167
-      servername: www.samsung.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_45|4.3MB/s"
+      name: "\U0001F1FA\U0001F1F8US_26|3.0MB/s"
       network: tcp
       port: "10000"
       reality-opts:
@@ -2674,58 +1864,24 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F1\U0001F1FBLV_1|2.3MB/s"
+      name: "\U0001F1E8\U0001F1EDCH_3|1.7MB/s"
       network: tcp
       port: "443"
       reality-opts:
-        public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
-        short-id: 532e18d89700dc9b
-      server: 46.28.64.160
-      servername: www.ubuntu.com
+        public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+        short-id: 19253fae84102271
+      server: 45.90.59.15
+      servername: www.cloudflare.com
       tls: true
       type: vless
       udp: true
-      uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
-      xudp: true
-    - alpn:
-        - h2
-        - http/1.1
-      client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1ECSG_10|1.4MB/s"
-      network: tcp
-      port: "443"
-      server: of.interviewpig.xyz
-      servername: of.interviewpig.xyz
-      tls: true
-      type: vless
-      udp: true
-      uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
+      uuid: 3950b45e-740d-4dca-ac95-505ec8534592
       xudp: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F8\U0001F1EASE_6|2.5MB/s"
-      network: ws
-      port: "443"
-      server: 13.63.224.148
-      servername: aws20-a6b4.ir-learn.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
-      ws-opts:
-        headers:
-            Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
-        path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
-      xudp: true
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F8\U0001F1EASE_7|2.4MB/s"
+      name: "\U0001F1F8\U0001F1EASE_6|1.7MB/s"
       network: ws
       port: "443"
       server: aws20-a6b4.ir-learn.com
@@ -2737,27 +1893,13 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/36.0.1985.125 Safari/537.36
+            User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; SM-J111M Build/LMY47V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
         path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
-      xudp: true
-    - encryption: none
-      name: "\U0001F1E6\U0001F1EAAE_1|1.7MB/s"
-      network: ws
-      port: "22573"
-      server: 84.235.244.108
-      type: vless
-      udp: true
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-      ws-opts:
-        headers:
-            Host: uae.unixzone.us
-            User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; A37fw Build/LMY47V) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-        path: /
       xudp: true
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_14|1.8MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_7|1.8MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2772,7 +1914,7 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_15|2.6MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_8|1.7MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2788,7 +1930,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_16|2.6MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_9|1.9MB/s"
       network: tcp
       port: "443"
       reality-opts:
@@ -2801,28 +1943,9 @@ proxies:
       udp: true
       uuid: 3e5a3850-35d1-4e6d-9028-33a65af4903b
       xudp: true
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: ❓Other_7|3.1MB/s
-      network: ws
-      port: "443"
-      server: 104.21.66.69
-      servername: god.vahidedr.workers.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 3e622f73-d655-4d71-911a-d8b9b2a57e98
-      ws-opts:
-        headers:
-            Host: god.vahidedr.workers.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-        path: /?ed=2048
-      xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1EE\U0001F1EAIE_1|2.5MB/s"
+      name: "\U0001F1EE\U0001F1EAIE_1|3.1MB/s"
       network: ws
       port: "443"
       server: 63.33.112.153
@@ -2834,28 +1957,12 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
+            User-Agent: Mozilla/5.0 (X11; U; Linux i586; en-US) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/5.0.342.1 Safari/533.2
         path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1E6SA_1|1.3MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc
-        short-id: e268aaad66c7383e
-      server: 130.94.57.31
-      servername: www.ubuntu.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 418e46e0-288d-46d2-9d81-fcc8474ab52c
       xudp: true
     - client-fingerprint: firefox
       encryption: none
-      name: "\U0001F1E8\U0001F1EDCH_4|1.7MB/s"
+      name: "\U0001F1E8\U0001F1EDCH_4|2.3MB/s"
       network: xhttp
       port: "8010"
       server: 143.246.202.102
@@ -2871,8 +1978,23 @@ proxies:
       xudp: true
     - alpn:
         - h2
-        - http/1.1
-      client-fingerprint: firefox
+      client-fingerprint: chrome
+      encryption: none
+      name: ❓Other_2|1.3MB/s
+      network: xhttp
+      port: "8010"
+      server: 185.103.164.69
+      servername: ch3.skskks.top
+      tls: true
+      type: vless
+      udp: true
+      uuid: 43875cea-4940-4e9c-8362-b3858171968f
+      xhttp-opts:
+        host: ch3.skskks.top
+        mode: auto
+        path: /xh
+      xudp: true
+    - client-fingerprint: chrome
       encryption: none
       name: "\U0001F1EB\U0001F1EEFI_2|2.2MB/s"
       network: xhttp
@@ -2892,7 +2014,7 @@ proxies:
         - h2
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1E8\U0001F1EDCH_5|1.4MB/s"
+      name: ❓Other_3|1.3MB/s
       network: xhttp
       port: "8010"
       server: ch3.skskks.top
@@ -2907,26 +2029,8 @@ proxies:
         path: /xh
       xudp: true
     - client-fingerprint: chrome
-      encryption: none
-      grpc-opts:
-        grpc-service-name: e5a7bdb1f8ee
-      name: "\U0001F1E9\U0001F1EADE_52|3.9MB/s"
-      network: grpc
-      port: "443"
-      reality-opts:
-        public-key: 0i_3nil6CswXhfaGCDcvTnpazWsXt6g3odPoMnIbcRs
-        short-id: 963e48fffa28d49f
-      server: 144.31.217.127
-      servername: neaf2fd.meshstatic.uk
-      tls: true
-      type: vless
-      udp: true
-      uuid: 44674be3-f15e-4be9-9f87-4e9b3ded106f
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_46|1.7MB/s"
+      name: "\U0001F1FA\U0001F1F8US_27|4.3MB/s"
       network: tcp
       port: "22707"
       reality-opts:
@@ -2942,7 +2046,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_47|5.5MB/s"
+      name: "\U0001F1FA\U0001F1F8US_28|4.8MB/s"
       network: tcp
       port: "23576"
       reality-opts:
@@ -2958,7 +2062,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_48|5.0MB/s"
+      name: "\U0001F1FA\U0001F1F8US_29|4.1MB/s"
       network: tcp
       port: "23576"
       reality-opts:
@@ -2974,7 +2078,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_17|1.5MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_10|3.1MB/s"
       network: tcp
       port: "23576"
       reality-opts:
@@ -2990,7 +2094,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_18|1.9MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_11|3.9MB/s"
       network: tcp
       port: "23576"
       reality-opts:
@@ -3006,7 +2110,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_4|1.5MB/s"
+      name: "\U0001F1EB\U0001F1F7FR_2|2.7MB/s"
       network: tcp
       port: "23576"
       reality-opts:
@@ -3022,7 +2126,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_5|1.9MB/s"
+      name: "\U0001F1EB\U0001F1F7FR_3|1.5MB/s"
       network: tcp
       port: "23576"
       reality-opts:
@@ -3036,60 +2140,10 @@ proxies:
       uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
       xudp: true
     - alpn:
-        - h2
-      client-fingerprint: chrome
-      encryption: none
-      fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-      name: "\U0001F1E9\U0001F1EADE_53|2.5MB/s"
-      network: xhttp
-      port: "443"
-      server: 90.98.5.253
-      servername: grok.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
-      xhttp-opts:
-        host: agatha.global.ssl.fastly.net
-        mode: packet-up
-        path: /ed=2048
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_49|5.7MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: aHhylDmJKn--tWe46ToBKG37oQcAIkK1LEqMUv271ls
-        short-id: b62a206e928f79e5
-      server: 195.123.240.202
-      servername: www.ubuntu.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4bd9a50d-204f-4df6-a8a8-120f4c4d0e61
-      xudp: true
-    - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
-      http-opts:
-        headers:
-            Host:
-                - play.googleapis.com
-        path:
-            - /
-      name: "\U0001F1F9\U0001F1F7TR_1|1.7MB/s"
-      network: http
-      port: "8443"
-      server: tr.subscriptionservice.ir
-      type: vless
-      udp: true
-      uuid: 525d0004-f81a-49bb-bfab-4fe8e1a8b1ae
-      xudp: true
-    - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_50|4.9MB/s"
+      name: "\U0001F1FA\U0001F1F8US_30|4.0MB/s"
       network: ws
       port: "443"
       server: 54.148.89.32
@@ -3101,80 +2155,31 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.101 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
         path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
       xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: ❓Other_8|1.8MB/s
-      network: ws
-      port: "443"
-      server: 188.114.97.1
-      servername: wallweb-europe1-feri.orkant.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 5a35eab4-740e-49dd-851b-a48c1e7bd6d6
-      ws-opts:
-        headers:
-            Host: wallweb-europe1-feri.orkant.dev
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/40.0.2214.111 Safari/537.36
-        path: /alf-ws-17b2
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1EB\U0001F1F7FR_6|1.9MB/s"
-      network: ws
-      port: "443"
-      server: wallweb-europe1-feri.orkant.dev
-      servername: wallweb-europe1-feri.orkant.dev
-      tls: true
-      type: vless
-      udp: true
-      uuid: 5a35eab4-740e-49dd-851b-a48c1e7bd6d6
-      ws-opts:
-        headers:
-            Host: wallweb-europe1-feri.orkant.dev
-            User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
-        path: /alf-ws-17b2
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_19|1.6MB/s"
-      network: tcp
-      port: "8443"
-      reality-opts:
-        public-key: 5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8
-        short-id: 7f3a9c1e5b8d2460
-      server: 31.59.169.9
-      servername: de1.seliora.ru
-      tls: true
-      type: vless
-      udp: true
-      uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_54|2.5MB/s"
-      network: tcp
+      grpc-opts:
+        grpc-service-name: fbff9296e4c2
+      name: "\U0001F1EA\U0001F1F8ES_7|1.8MB/s"
+      network: grpc
       port: "443"
       reality-opts:
-        public-key: byVs3WcIhJEHbHm1TV8NtwmmELscoxSTxRA26Azu03k
-        short-id: fafeb7d1fb8c
-      server: 31.77.129.187
-      servername: www.arm.com
+        public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+        short-id: 5bdc33e6167b1475
+      server: 196.196.149.4
+      servername: ec5a2bg.es2.hopnode.icu
       tls: true
       type: vless
       udp: true
-      uuid: 600ad87c-a7ac-4f5f-af54-77c488bdbf37
+      uuid: 55bd4521-3f45-4749-9855-6f37d0140984
       xudp: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_51|6.1MB/s"
+      name: "\U0001F1FA\U0001F1F8US_31|53.5MB/s"
       network: ws
       port: "443"
       server: 100.62.176.71
@@ -3186,14 +2191,14 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
         path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
       xudp: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_52|14.7MB/s"
+      name: "\U0001F1FA\U0001F1F8US_32|8.4MB/s"
       network: ws
       port: "443"
       server: aws26-31bb.ir-learn.com
@@ -3205,12 +2210,14 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
+            User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
         path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
       xudp: true
-    - client-fingerprint: chrome
+    - alpn:
+        - http/1.1
+      client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F8\U0001F1EASE_8|2.4MB/s"
+      name: "\U0001F1F8\U0001F1EASE_7|2.4MB/s"
       network: ws
       port: "443"
       server: 13.61.204.146
@@ -3221,15 +2228,15 @@ proxies:
       uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
       ws-opts:
         headers:
-            Host: aws92-a1f3.ir-learn.com
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.63 Safari/537.36
+            Host: ""
+            User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
         path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
       xudp: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F8\U0001F1EASE_9|2.4MB/s"
+      name: "\U0001F1F8\U0001F1EASE_8|2.4MB/s"
       network: ws
       port: "443"
       server: leviko-se0632.shopingggg.ir
@@ -3241,13 +2248,13 @@ proxies:
       ws-opts:
         headers:
             Host: ""
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/40.0.2214.111 Safari/537.36
+            User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.181 Safari/537.36
         path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
       xudp: true
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_53|5.0MB/s"
+      name: "\U0001F1FA\U0001F1F8US_33|5.4MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3262,7 +2269,7 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1EEFI_3|2.2MB/s"
+      name: "\U0001F1EB\U0001F1EEFI_3|2.8MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3278,7 +2285,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_54|4.8MB/s"
+      name: "\U0001F1FA\U0001F1F8US_34|4.5MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3294,7 +2301,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_55|1.6MB/s"
+      name: "\U0001F1FA\U0001F1F8US_35|2.5MB/s"
       network: tcp
       port: "8443"
       reality-opts:
@@ -3310,7 +2317,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_6|2.5MB/s"
+      name: "\U0001F1EC\U0001F1E7GB_3|1.4MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3326,39 +2333,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_7|2.6MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 142.202.51.12
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: random
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_8|2.5MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 142.202.51.27
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_56|5.2MB/s"
+      name: "\U0001F1FA\U0001F1F8US_36|16.6MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3374,7 +2349,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_20|2.5MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_12|1.3MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3390,7 +2365,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_21|3.5MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_13|2.6MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3406,7 +2381,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_22|2.6MB/s"
+      name: "\U0001F1F3\U0001F1F1NL_14|3.8MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3422,7 +2397,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_57|5.0MB/s"
+      name: "\U0001F1FA\U0001F1F8US_37|18.1MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3438,7 +2413,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E8\U0001F1EDCH_6|1.5MB/s"
+      name: "\U0001F1E8\U0001F1EDCH_5|1.5MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3454,7 +2429,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_9|1.0MB/s"
+      name: "\U0001F1EC\U0001F1E7GB_4|3.0MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3468,40 +2443,9 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
     - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_10|2.5MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 149.7.16.241
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_11|2.3MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 149.7.16.32
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_12|2.7MB/s"
+      name: "\U0001F1EC\U0001F1E7GB_5|2.5MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3517,7 +2461,23 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1ECSG_11|1.7MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_10|1.1MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 149.88.106.72
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: ❓Other_4|1.1MB/s
       network: tcp
       port: "8443"
       reality-opts:
@@ -3532,13 +2492,13 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_58|5.0MB/s"
+      name: "\U0001F1F2\U0001F1FDMX_5|4.9MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 15.204.108.116
+      server: 151.242.20.16
       servername: cloudflare.com
       tls: true
       type: vless
@@ -3547,7 +2507,7 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_55|3.6MB/s"
+      name: ❓Other_5|3.0MB/s
       network: tcp
       port: "52014"
       reality-opts:
@@ -3563,7 +2523,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_56|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_35|2.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3578,13 +2538,13 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_57|2.5MB/s"
-      network: raw
+      name: "\U0001F1E9\U0001F1EADE_36|2.9MB/s"
+      network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 151.242.31.160
+      server: 151.242.31.151
       servername: cloudflare.com
       tls: true
       type: vless
@@ -3594,7 +2554,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_58|2.7MB/s"
+      name: "\U0001F1E9\U0001F1EADE_37|1.3MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3610,7 +2570,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_59|2.6MB/s"
+      name: "\U0001F1E9\U0001F1EADE_38|4.1MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3626,13 +2586,13 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_60|2.7MB/s"
+      name: "\U0001F1E9\U0001F1EADE_39|2.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 151.242.31.178
+      server: 151.242.31.196
       servername: cloudflare.com
       tls: true
       type: vless
@@ -3641,7 +2601,83 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EA\U0001F1F8ES_7|2.5MB/s"
+      name: "\U0001F1E9\U0001F1EADE_40|3.1MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 151.242.31.43
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_41|4.1MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 151.242.31.52
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_42|4.0MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 151.242.31.61
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_43|4.1MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 151.242.31.88
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_44|4.1MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 151.242.31.97
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: ❓Other_6|1.8MB/s
       network: tcp
       port: "52014"
       reality-opts:
@@ -3657,55 +2693,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1EASE_10|2.5MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 151.247.88.16
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1EASE_11|2.3MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 151.247.88.25
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1EASE_12|1.4MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 151.247.88.88
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1E6\U0001F1F9AT_2|1.8MB/s"
+      name: "\U0001F1E6\U0001F1F9AT_2|2.6MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3719,9 +2707,39 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
     - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E6\U0001F1F9AT_3|2.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 154.47.19.45
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_38|57.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 157.254.25.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_61|2.0MB/s"
+      name: "\U0001F1E9\U0001F1EADE_45|2.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3736,7 +2754,7 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_62|1.3MB/s"
+      name: "\U0001F1E9\U0001F1EADE_46|4.0MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3752,7 +2770,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_63|2.7MB/s"
+      name: "\U0001F1E9\U0001F1EADE_47|2.6MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3767,13 +2785,13 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_59|2.9MB/s"
+      name: "\U0001F1FA\U0001F1F8US_39|1.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 162.251.60.16
+      server: 162.251.60.38
       servername: cloudflare.com
       tls: true
       type: vless
@@ -3783,7 +2801,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_60|3.3MB/s"
+      name: "\U0001F1FA\U0001F1F8US_40|1.2MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3799,7 +2817,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_7|2.4MB/s"
+      name: "\U0001F1EB\U0001F1F7FR_4|3.8MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3815,54 +2833,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_8|1.7MB/s"
-      network: tcp
-      port: "8443"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 167.17.64.218
-      servername: adfstat.yandex.ru
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_9|2.5MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 167.17.64.245
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_61|5.4MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 167.88.61.28
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F9\U0001F1F7TR_2|1.7MB/s"
+      name: "\U0001F1F9\U0001F1F7TR_1|1.4MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3878,7 +2849,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_62|2.5MB/s"
+      name: "\U0001F1FA\U0001F1F8US_41|2.4MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3894,7 +2865,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_63|2.4MB/s"
+      name: "\U0001F1FA\U0001F1F8US_42|4.4MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3910,13 +2881,13 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: ❓Other_9|10.7MB/s
+      name: "\U0001F1FA\U0001F1F8US_43|14.8MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 169.197.141.87
+      server: 169.197.141.8
       servername: cloudflare.com
       tls: true
       type: vless
@@ -3926,23 +2897,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_10|2.3MB/s"
-      network: tcp
-      port: "8443"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 172.99.189.219
-      servername: adfstat.yandex.ru
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_11|2.5MB/s"
+      name: "\U0001F1EB\U0001F1F7FR_5|2.5MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -3955,57 +2910,10 @@ proxies:
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_13|1.3MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 172.99.190.118
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_14|2.6MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 172.99.190.19
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_15|2.7MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 172.99.190.209
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
     - client-fingerprint: random
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_16|2.8MB/s"
+      name: "\U0001F1EC\U0001F1E7GB_6|3.9MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4021,7 +2929,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EC\U0001F1E7GB_17|1.9MB/s"
+      name: ❓Other_7|1.0MB/s
       network: tcp
       port: "52014"
       reality-opts:
@@ -4035,15 +2943,14 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
     - client-fingerprint: chrome
-      encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_64|18.4MB/s"
+      name: "\U0001F1FA\U0001F1F8US_44|6.8MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 173.232.182.16
+      server: 176.116.32.16
       servername: cloudflare.com
       tls: true
       type: vless
@@ -4053,23 +2960,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_65|4.5MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 173.232.186.16
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_64|2.7MB/s"
+      name: "\U0001F1E9\U0001F1EADE_48|2.9MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4085,7 +2976,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1F8\U0001F1F0SK_1|2.5MB/s"
+      name: "\U0001F1F8\U0001F1F0SK_1|1.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4101,7 +2992,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E8\U0001F1EDCH_7|2.5MB/s"
+      name: "\U0001F1E8\U0001F1EDCH_6|2.0MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4116,7 +3007,22 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1E8\U0001F1EDCH_8|2.3MB/s"
+      name: "\U0001F1E8\U0001F1EDCH_7|2.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 178.83.209.43
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E8\U0001F1EDCH_8|2.5MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4132,7 +3038,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_12|2.5MB/s"
+      name: "\U0001F1EB\U0001F1F7FR_6|4.4MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4146,9 +3052,24 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
     - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E8\U0001F1E6CA_4|6.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 178.93.212.106
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_13|2.7MB/s"
+      name: "\U0001F1EB\U0001F1F7FR_7|2.8MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4164,7 +3085,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1E6UA_1|2.1MB/s"
+      name: "\U0001F1FA\U0001F1E6UA_1|2.4MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4180,7 +3101,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_6|1.7MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_11|2.4MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4196,7 +3117,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_7|1.7MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_12|2.0MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4212,7 +3133,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_8|1.8MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_13|1.9MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4228,7 +3149,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_9|1.4MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_14|2.5MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4244,13 +3165,13 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_10|2.1MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_15|1.9MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 185.164.175.61
+      server: 185.164.175.52
       servername: cloudflare.com
       tls: true
       type: vless
@@ -4260,7 +3181,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_11|2.1MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_16|2.6MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4276,7 +3197,7 @@ proxies:
     - client-fingerprint: firefox
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_12|2.3MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_17|1.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4292,7 +3213,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_13|2.4MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_18|1.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4308,7 +3229,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_66|16.2MB/s"
+      name: "\U0001F1FA\U0001F1F8US_45|5.2MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4322,24 +3243,9 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
     - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_67|5.7MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 185.215.133.16
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E7\U0001F1EABE_2|1.9MB/s"
+      name: "\U0001F1E7\U0001F1EABE_3|3.8MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4353,24 +3259,9 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       xudp: true
     - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_68|4.7MB/s"
-      network: tcp
-      port: "52014"
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 188.208.49.16
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      xudp: true
-    - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_69|5.8MB/s"
+      name: "\U0001F1FA\U0001F1F8US_46|8.5MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4385,13 +3276,13 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_14|2.3MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_19|2.5MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 202.50.253.106
+      server: 202.50.253.34
       servername: cloudflare.com
       tls: true
       type: vless
@@ -4401,7 +3292,7 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_15|2.3MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_20|1.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
@@ -4416,13 +3307,13 @@ proxies:
       xudp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: "\U0001F1FA\U0001F1F8US_70|5.8MB/s"
+      name: "\U0001F1EE\U0001F1F9IT_21|3.7MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
-      server: 207.210.125.16
+      server: 202.50.253.61
       servername: cloudflare.com
       tls: true
       type: vless
@@ -4432,13 +3323,1162 @@ proxies:
     - client-fingerprint: chrome
       encryption: none
       flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_65|3.4MB/s"
+      name: "\U0001F1E9\U0001F1EADE_49|3.8MB/s"
       network: tcp
       port: "52014"
       reality-opts:
         public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
         short-id: d4b7e8c1a9f2b3e5
       server: 212.135.83.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_50|4.1MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 212.60.154.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_51|2.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 217.216.242.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_52|2.0MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 217.216.246.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_15|2.9MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 217.217.212.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_16|4.2MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 217.217.212.25
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_17|3.9MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 217.217.212.43
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_18|2.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 217.217.212.52
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1F7FR_8|2.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.109.228.76
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EC\U0001F1E7GB_7|2.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.114.120.152
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EC\U0001F1E7GB_8|2.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.114.120.40
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_47|3.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.64.138.97
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: ❓Other_8|1.7MB/s
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.86.135.39
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: ❓Other_9|1.1MB/s
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.86.135.90
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_48|1.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.91.100.240
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: ❓Other_10|2.5MB/s
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.91.100.67
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_49|11.2MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.91.101.42
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_50|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 38.91.106.78
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: ❓Other_11|4.9MB/s
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 45.43.206.160
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_51|2.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 45.43.206.43
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1F7FR_9|2.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 57.128.117.185
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1F7FR_10|3.9MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 57.128.126.34
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_53|2.6MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 57.129.76.106
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_54|2.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 62.41.37.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1EASE_9|2.6MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 62.93.166.132
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1EASE_10|2.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 62.93.166.155
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1F0\U0001F1F7KR_2|1.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.176.226.66
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: random
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_55|1.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.115
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: random
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_56|2.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.151
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_57|1.0MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_58|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.196
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_59|4.0MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.214
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_60|2.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.223
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_61|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.241
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_62|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.34
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_63|2.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_64|2.4MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.204.147.97
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_52|6.6MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 67.219.151.70
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_53|6.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 67.220.73.147
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_54|13.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 68.67.199.61
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_55|2.2MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 69.10.173.62
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_56|12.1MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 76.9.109.52
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_65|2.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 79.127.141.110
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EB\U0001F1F7FR_11|1.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 79.127.169.139
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EA\U0001F1F8ES_8|1.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 80.174.120.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: random
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EA\U0001F1F8ES_9|2.9MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 80.174.120.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EE\U0001F1F9IT_22|1.9MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 81.22.36.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E6\U0001F1F9AT_4|2.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.110.60.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E6\U0001F1F9AT_5|2.6MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.110.60.88
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E7\U0001F1EABE_4|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.152.192.101
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E7\U0001F1EABE_5|2.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.152.192.117
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E7\U0001F1EABE_6|2.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.152.192.176
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: "\U0001F1E8\U0001F1EDCH_9|2.1MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.233.52
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_66|2.0MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.106
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_67|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.134
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_68|1.6MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.143
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_69|3.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.152
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_70|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_71|2.5MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.170
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_72|4.0MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.188
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_73|1.9MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.25
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_74|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.34
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_75|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.43
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_76|1.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.52
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_77|3.6MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.61
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_78|2.7MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1E9\U0001F1EADE_79|1.4MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.153.62.97
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_19|4.2MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.23.165.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_20|2.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.23.165.25
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_21|2.6MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.23.165.61
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F4NO_2|1.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.40.51.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EC\U0001F1F7GR_1|2.3MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.47.179.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: random
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1ED\U0001F1FAHU_1|1.8MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 87.229.35.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EC\U0001F1E7GB_9|2.2MB/s"
+      network: tcp
+      port: "52014"
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 87.83.1.7
       servername: cloudflare.com
       tls: true
       type: vless
